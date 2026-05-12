@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>To-Do List</h1>
+    <input type="text" id="text" placeholder="add task">
+    <button onclick="addTask()">Add task</button>
+    <button onclick="reset()">reset</button>
+    <ul id="input">
+
+        
+    </ul>
+
+
+    <script>
+        
+        function addTask(){
+            const text = document.getElementById("text").value
+            const userInput = document.getElementById("input")
+            const list = document.createElement("li")
+            list.textContent = text
+            userInput.appendChild(list)
+        }
+        function reset(){
+            const userInput = document.getElementById("input").textContent = ""
+        }
+        
+
+    </script>
+    
+</body>
+</html>

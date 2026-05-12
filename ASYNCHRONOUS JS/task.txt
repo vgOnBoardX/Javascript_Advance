@@ -1,0 +1,17 @@
+Exercise 1
+
+Synchronous Javascript
+
+Example using console.log(task 1) * 4
+
+Asynchronous Javascript
+
+Example using setTimeout(()={})
+
+Fetching API
+
+1.First will return a promise
+2. promise three states (pending, fulfilled, rejected)
+3. pending is intial stage, fullfilled if the data is successfully fetched
+4. Response 
+5. Fetching Data

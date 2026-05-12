@@ -1,0 +1,19 @@
+[
+  {
+    "id": 100,
+    "Name": "Rahul Das",
+    "Course": "Web Development",
+    "Duration": "6 Months",
+    "Languages": "English, Hindi",
+    "friends": [
+      {
+        "Name": "Suman",
+        "Relation": "Best Friend"
+      },
+      {
+        "Name": "Priya",
+        "Relation": "Classmate"
+      }
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+
+    <script>
+       let stat = true;
+       let prom = new Promise((resolve,reject)=>{
+            if(stat){
+                resolve("I have been fulfilled")
+            }
+            else{
+                reject("I have been rejected")
+            }
+       })
+       console.log(prom)
+       
+
+       let prom1 = new Promise((resolve, reject)=>{
+        setTimeout(()=>{
+            console.log("I am promise 1")
+            resolve(100)
+        }, 1000)
+       })
+       let prom2 = new Promise((resolve, reject)=>{
+        setTimeout(()=>{
+            console.log("I am promise 2")
+            resolve(200)
+        }, 2000)
+       })
+       let prom3 = new Promise((resolve, reject)=>{
+        setTimeout(()=>{
+            console.log("I am promise 3")
+            resolve(300)
+        }, 3000)
+       })
+       let sum=0;
+       Promise.all([prom1, prom2, prom3]).then((result)=>{
+            // for(let i=0; i<result.length;i++){
+            //     sum += result[i];
+            // }
+
+            for(let i in result){
+                sum += result[i]
+            }
+            console.log(`Result : ${result}`)
+            console.log(`Sum of the value of fulfilled: ${sum}`)
+       })
+       
+
+
+    </script>
+</body>
+</html>
